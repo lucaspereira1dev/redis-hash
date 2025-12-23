@@ -1,0 +1,27 @@
+# ==================================================
+# CENSO POPULACIONAL - THE WORKMAZE (REDIS HASH)
+# ==================================================
+
+# 1. O Líder da Expedição
+# Um anão burocrata, estressado e razoavelmente sóbrio.
+HSET dwarf:001 nome "Kogan Punho-de-Ferro" profissao "Administrador" cla "Realeza da Montanha" nivel_habilidade 8 nivel_alcool 0.05 humor "Estressado" barba "Trançada com Ouro"
+
+# 2. O Minerador Lendário
+# Urist, o herói da classe trabalhadora.
+HSET dwarf:002 nome "Urist McMiner" profissao "Minerador" cla "Sindicato da Picareta" nivel_habilidade 20 nivel_alcool 2.50 humor "Focado" barba "Cheia de Poeira" item_lendario "Picareta de Adamantina"
+
+# 3. A Mestre Cervejeira
+# Responsável pela felicidade da fortaleza. Nunca está sóbria.
+HSET dwarf:003 nome "Bimbur Barril-Cheio" profissao "Cervejeira" cla "Filhos do Lúpulo" nivel_habilidade 15 nivel_alcool 4.80 humor "Alegre" barba "Ruiva e Molhada"
+
+# 4. O Comandante da Milícia
+# Perdeu um olho lutando contra Goblins.
+HSET dwarf:004 nome "Thora Quebra-Escudos" profissao "Guerreira" cla "Realeza da Montanha" nivel_habilidade 12 nivel_alcool 1.20 humor "Vigilante" barba "Curta e Chamuscada" cicatrizes "Olho esquerdo perdido"
+
+# 5. O Artesão Possuído
+# Entrou em 'Strange Mood'. Perigoso.
+HSET dwarf:005 nome "Lokum O Estranho" profissao "Artesão de Ossos" cla "Sem Cla" nivel_habilidade 3 nivel_alcool 0.0 humor "Possuído" barba "Emaranhada" desejo_imediato "Casco de Tartaruga"
+
+# ==================================================
+# FIM DO POVOAMENTO
+# ==================================================
